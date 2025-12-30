@@ -1,0 +1,48 @@
+/* Hide scrollbar but allow mouse wheel scrolling for sidebar */
+.sidebar-scroll-hide::-webkit-scrollbar {
+  display: none;
+}
+.sidebar-scroll-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Use border-box everywhere for sane sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Keep the page from scrolling; flex layout in App.jsx controls sizing */
+body {
+  overflow: hidden;
+}
+
+/* VERY IMPORTANT: let the map fill its parent, NOT the whole viewport */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+}
+
+form[style*="position: fixed"] {
+  z-index: 2000 !important;
+  pointer-events: auto !important;
+  user-select: auto !important;
+}
+
+button {
+  pointer-events: auto !important;
+  user-select: auto !important;
+}
+
+div[style*="sidebar"] {
+  min-width: 240px !important;
+}

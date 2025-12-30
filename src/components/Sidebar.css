@@ -1,0 +1,6 @@
+/* CSS styles to make the sidebar width adjustable */
+.sidebar {
+  resize: horizontal;
+  overflow: auto;
+  width: 300px; /* Default width increased */
+}
